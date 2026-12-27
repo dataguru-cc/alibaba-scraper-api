@@ -45,7 +45,7 @@ Get product details from an Alibaba product URL, including quantity-based prices
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/alibaba/products/details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/alibaba-product-details/
 - Documentation: https://dataguru.cc/documentation/alibaba-product-details/
 
@@ -191,7 +191,7 @@ Search Alibaba by keyword and get matching wholesale products with titles, price
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/alibaba/products/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/alibaba-product-search/
 - Documentation: https://dataguru.cc/documentation/alibaba-product-search/
 
